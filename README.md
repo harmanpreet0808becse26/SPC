@@ -1,6 +1,6 @@
 # Structured Programming Concepts (26CSE0105) – Practical File
 
-Naitik Arora | Roll No. 2610991116 | BE (CSE) Sem 1, Chitkara University
+Harmanpreet Singh Roll No. 2610990808 | BE (CSE) Sem 1, Chitkara University
 
 | File | Aim |
 | --- | --- |
